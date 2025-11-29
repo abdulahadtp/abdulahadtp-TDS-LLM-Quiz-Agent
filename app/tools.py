@@ -5,6 +5,7 @@ import httpx
 from playwright.async_api import async_playwright
 import logging
 import json
+from typing import Any, Dict
 
 logger = logging.getLogger(__name__)
 
